@@ -1,0 +1,14 @@
+API_KEY = "your_api_key_here"
+API_SECRET = "your_api_secret_here"
+
+TESTNET = True
+LOG_LEVEL = "INFO"
+
+DEFAULT_SYMBOL = "BTCUSDT"
+DEFAULT_QUANTITY = 0.001
+
+DEFAULT_ORDER_TYPE = "market"
+DEFAULT_SIDE = "BUY"
+
+MAX_ORDER_SIZE = 1.0
+MAX_DAILY_TRADES = 100
